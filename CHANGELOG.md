@@ -1,3 +1,15 @@
+## 1.7.8 (15 Dec, 2026)
+
+FEATURES:
+   * Add wait_for_urls for RHCS provider 1.7.14
+   * Align classic module with rhcs provider 1.7.13
+
+ENHANCEMENTS:
+ * Chores
+   * Add reviewer and approver to OWNERS
+ * Documentation
+   * Document AWS data-source permissions
+
 ## 1.7.7 (12 Nov, 2026)
 
 FEATURES:
